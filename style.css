@@ -1,0 +1,78 @@
+.{
+    margin-right: 2%;
+}  
+
+.caja{
+    display:inline-block ;
+    padding: 5px; 
+    }
+.bloque1{
+    border-bottom: 2px solid rgba(0, 0, 0, 0.312);
+} 
+
+
+.imagen{
+    display: inline-block;
+    width: 60px;
+    height: 60px;
+    vertical-align: top;
+    margin-right: 20px;
+    border:1px solid rgb(253, 251, 251);
+    border-radius: 2px;
+    
+    
+}
+.imagen:hover{
+    transform: scale(2);
+}
+    
+
+.contenido{
+   
+    display: inline-block;
+    
+    
+}
+.contenido h2{
+    vertical-align: top;
+    
+}
+.contenido h2::before{
+    margin-right: 10px;
+    content: " \2726";
+    color:rgba(236, 205, 5, 0.888);
+
+}
+.boton{
+    background-color: rgba(33, 113, 209, 0.778);
+    color: white;
+    height: 25px;
+    width: 80px;
+    border: 0;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}
+.boton:hover{
+    background-color: rgb(1, 1, 36);
+    
+}
+.boton:active{
+    background-color: chartreuse;
+}
+.contenedor-tarjeta{
+    width: 55%;   
+    border:2px solid rgba(0, 0, 0, 0.312);
+   
+    margin-top: 20px;
+    border-radius: 8px;
+    
+}
+
+    
+    
+    
+
+
+
+
+
